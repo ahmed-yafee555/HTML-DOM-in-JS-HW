@@ -1,0 +1,50 @@
+@import url('https://fonts.googleapis.com/css2?family=Lobster&family=Poppins:wght@100;200;300;400;500;600;700&display=swap');
+
+h1 {
+
+    text-align: center;
+
+}
+
+form {
+
+    max-width: 300px;
+
+    margin: 0 auto;
+
+    font-family: 'Poppins', sans-serif;
+
+    text-align: center;
+
+}
+
+div {
+
+    margin-bottom: 10px;
+
+    font-family: 'Poppins', sans-serif;
+
+}
+
+button {
+
+    font-family: 'Poppins', sans-serif;
+
+    cursor: pointer;
+
+}
+
+#message {
+
+    text-align: center;
+
+    height: 30px;
+
+    font-size: 20px;
+
+    margin-top: 10px;
+
+    color: black;
+
+    background-color: rgb(168, 61, 22);
+}
